@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kathmandu Business Campus Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+        <img src ="college logo.png" alt="KBC Logo" class="logo-image">
+        </div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <i class="fas fa-bars"></i>
+        </label>
+
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#resume">Student Resume</a></li>
+            <li><a href="#registration">Student Registration</a></li>
+            <li><a href="#map">Campus Map</a></li>
+            <li><a href="#footer">About Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <h1>Welcome to Kathmandu Business Campus</h1>
+        <p>Located at Balaju Bypass, Kathmandu</p>
+    </section>
+
+    <section id="resume" class="resume-section">
+        <div class="resume-card">
+            <img src="mypic.jpeg" alt="Student Photo">
+            <h2>Dipin Khatri</h2>
+            <p>Bachelor in Computer Application (BCA)</p>
+            <p>Email: dipinkhatri@gmail.com</p>
+            <p>Phone: 981234567</p>
+            <p>GPA: 3.8 | Semester: 3rd</p>
+
+            <h3>Skills</h3>
+            <div class="skill">
+                <span>HTML</span>
+                <div class="bar html"></div>
+            </div>
+            <div class="skill">
+                <span>CSS</span>
+                <div class="bar css"></div>
+            </div>
+            <div class="skill">
+                <span>Java</span>
+                <div class="bar java"></div>
+            </div>
+
+            <h3>Projects</h3>
+            <ul>
+                <li>College Website Project</li>
+                <li>Student Management System</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="registration" class="form-section">
+        <form>
+            <fieldset>
+                <legend>Personal Details</legend>
+                <input type="text" placeholder="Full Name" required>
+                <input type="date" required>
+                <select required>
+                    <option value="">Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Information</legend>
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Phone" required>
+                <input type="text" placeholder="Address">
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+                <input type="text" placeholder="Course">
+                <input type="number" placeholder="Semester">
+                <input type="file">
+            </fieldset>
+
+            <label class="terms">
+                <input type="checkbox" required> I agree to the terms and conditions
+            </label>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </section>
+
+    <section id="map" class="map-section">
+        <h2>Campus Location</h2>
+        <iframe
+            src="https://maps.google.com/maps?q=Kathmandu%20Business%20Campus%20Balaju%20Bypass&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Kathmandu Business Campus Map">
+        </iframe>
+        <p>Main campus located at Balaju Bypass, Kathmandu.</p>
+    </section>
+</main>
+
+<footer id="footer">
+    <p>Contact: info@kbc.edu.np</p>
+    <p>&copy; 2026 Kathmandu Business Campus</p>
+    <div class="social">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #483ce9;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #bfcca2;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 45px;
+    width: auto;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li a {
+    color: rgb(69, 10, 231);
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.menu li a:hover {
+    background: #fc0707;
+    border-radius: 5px;
+}
+
+.menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+/* ================= HERO ================= */
+.hero {
+    padding: 120px 20px 60px;
+    text-align: center;
+}
+
+/* ================= RESUME ================= */
+.resume-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.resume-card {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.resume-card:hover {
+    transform: scale(1.05);
+}
+
+/* PROFILE IMAGE */
+.resume-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.skill {
+    text-align: left;
+    margin-top: 10px;
+}
+
+.bar {
+    height: 8px;
+    background: #1271be;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.html { width: 90%; background: #e44d26; }
+.css  { width: 80%; background: #264de4; }
+.java { width: 70%; background: #f89820; }
+
+/* ================= FORM ================= */
+.form-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+form {
+    background: rgb(255, 255, 255);
+    padding: 25px;
+    width: 420px;
+    border-radius: 12px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+}
+
+input:invalid {
+    border: 2px solid rgb(8, 8, 8);
+}
+
+input:valid {
+    border: 2px solid rgb(18, 19, 18);
+}
+
+.terms {
+    display: block;
+    margin: 10px 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #111;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #333;
+}
+
+/* ================= MAP ================= */
+.map-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    margin: 15px 0;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.social i {
+    margin: 0 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        display: none;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+
+    #menu-toggle:checked + .menu-icon + .menu {
+        display: flex;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+}
